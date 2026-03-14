@@ -1,0 +1,7 @@
+[package]
+name = "ShortcutRun"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+windows = {version = "0.61.1", features = ["Win32_System_Console"]}
